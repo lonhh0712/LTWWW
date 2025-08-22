@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+    <servlet>
+        <servlet-name>indexServlet</servlet-name>
+        <servlet-class>fit.iuh.se.bai1.IndexServlet</servlet-class>
+        <init-param>
+            <param-name>username</param-name>
+            <param-value>002</param-value>
+        </init-param>
+        <init-param>
+            <param-name>email</param-name>
+            <param-value>002@gmail</param-value>
+        </init-param>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>indexServlet</servlet-name>
+        <url-pattern>/index</url-pattern>
+        <url-pattern>/index1</url-pattern>
+    </servlet-mapping>
+
+    <context-param>
+        <param-name>appName</param-name>
+        <param-value>Application Name</param-value>
+    </context-param>
+</web-app>
